@@ -1,0 +1,18 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.arabicworldscoreboard'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.arabicworldscoreboard'
+        minSdk 28
+        // Android 9 / Mars compatibility is the initial target.
+        targetSdk 28
+        versionCode 1
+        versionName '0.1.0-prototype'
+    }
+}
